@@ -1,25 +1,27 @@
-# [TODO: Full name]
+# Alejandro Jose Agapito Quiñones
 
 **Mechatronics Engineer · Hardware & Embedded Systems · Outdoor Mobile Robotics**
 
-I design electronics from schematic to enclosure, and I want to apply that experience to autonomous mobile robots that work outdoors. I currently develop hardware for telemetry equipment and sensors used in the mining industry, and I am **looking for a research internship at a robotics laboratory in Brazil**.
+I design electronics from schematic to enclosure, and I want to apply that experience to autonomous mobile robots that work outdoors. I currently develop hardware for telemetry equipment and sensors used in the mining industry, and I am **looking for a research internship at an R&D research laboratory**.
 
-📍 Lima, Peru &nbsp;·&nbsp; [Email](mailto:TODO) &nbsp;·&nbsp; [LinkedIn](TODO) &nbsp;·&nbsp; [CV (PDF)](TODO) &nbsp;·&nbsp; [ORCID](TODO)
+📍 Lima, Peru &nbsp;·&nbsp; [Email](aleagaq2145@gmail.com) &nbsp;·&nbsp; [LinkedIn](www.linkedin.com/in/alejandro-agapito-1424b4238) &nbsp;·&nbsp; [CV (PDF)](TODO) &nbsp;·&nbsp; [ORCID](https://orcid.org/0009-0003-4343-0035)
 
 ---
 
 ## Research interests
 
-- Autonomous mobile robots in outdoor environments
+- Autonomous mobile robots (ground or aquatic) in outdoor environments
 - Embedded hardware and sensing for field robotics
-- [TODO: one specific topic, e.g. localization, terrain perception, navigation]
+- Development of telemetry equipment for remote areas.
+- Computer vision for operational safety applications.
 
 ## Featured projects
 
 | Project | What it is | My role | Tools |
 |---|---|---|---|
-| [TODO: Outdoor robot name](projects/personal-project.md) | [TODO: one line] | [TODO] | [TODO] |
-| [TODO: Nanosatellite subsystem](projects/research-group-project.md) | [TODO: one line] | PCB design | [TODO: KiCad / Altium] |
+| [LUCI](projects/LUCI.md) | Quadruped robot for agriculture | Reviewer | Fusion |
+| [ECON](projects/ECON.md) | Room environment sensor | PCB & Enclosure design | Kicad & SolidWorks |
+| [KON-SAT](projects/KON-SAT.md) | 3U nanosatellite subsystems | PCB design | Altium & Kicad |
 | [TODO: Collaboration name](projects/collaboration-project.md) | [TODO: one line] | [TODO] | [TODO] |
 
 ## Technical skills
@@ -27,33 +29,41 @@ I design electronics from schematic to enclosure, and I want to apply that exper
 | Area | Tools and experience |
 |---|---|
 | **PCB design** | KiCad, Altium Designer |
-| **Firmware** | STM32, Code Composer Studio, [TODO: languages, peripherals, protocols] |
-| **Mechanical design** | Fusion (3D enclosures) |
-| **Robotics** | [TODO: sensors, actuators, frameworks you have really used] |
-| **Applications** | WhatsApp chatbots for data capture, interactive apps with Unity |
+| **Firmware** | STM32, Code Composer Studio, C/C++ |
+| **Mechanical design** | Fusion (robotic chassis), SolidWorks (Enclosures) |
+| **Robotics** | Brushed and Brushless motors, SLAM |
+| **Applications** | WhatsApp chatbots for data capture (JavaSript & Python), interactive apps with Unity (C#) |
 
 ## Experience
 
-**Hardware Development Engineer**, mining telemetry industry &nbsp;·&nbsp; [TODO: start year] – present
-Development of telemetry equipment and sensors: PCB design, firmware and enclosures.
+**Hardware Development Engineer**, mining telemetry industry &nbsp;·&nbsp; Aug 2026 – present
 
-**Application Engineer** &nbsp;·&nbsp; [TODO: years]
-[TODO: one line, without client names]
+&ensp; &nbsp; &nbsp; &nbsp; Development of telemetry equipment and sensors: PCB design, firmware and enclosures.
 
-**Research group contributor**, [TODO: group name], Universidad Nacional de Ingeniería &nbsp;·&nbsp; [TODO: years]
-PCB development for nanosatellite projects.
+**Research group contributor**, UNI-SAT, Universidad Nacional de Ingeniería &nbsp;·&nbsp; Mar 2025 – present
+
+&ensp; &nbsp; &nbsp; &nbsp; PCB development for 3U nanosatellite subsystems (OBC & PAYLOAD).
+
+**Project Development Assistant** &nbsp;·&nbsp; Jan 2026 - Jun 2026
+
+&ensp; &nbsp; &nbsp; &nbsp; Development of interactive apps for mining equipment maintenance processes.
+
+**Application Engineer** &nbsp;·&nbsp; Apr 2025 - Nov 2025
+
+&ensp; &nbsp; &nbsp; &nbsp; Development of chatbots and automation of logistics processes using ERP systems.
+
 
 ## Publications
 
 <!-- Delete this section if you have nothing to list. -->
 
-- [TODO: Authors]. (**[TODO: year]**). *[TODO: Title]*. [TODO: Venue]. [DOI](https://doi.org/TODO)
-  **My contribution:** [TODO: e.g. Hardware design and validation of the acquisition board]
+- Alejandro Agapito, Juan Palacios & Fidel Castro. (**2025**). *ENHANCING MISSION LONGEVITY IN SPACE ROBOTICS: A RECONFIGURABLE 2U CUBESAT 
+WITH HYBRID AERIAL-LEGGED LOCOMOTION*. International Astronautical Congress (IAC 2025), Sidney. [DOI](https://doi.org/10.52202/083078). **My contribution:** Lead author of the paper and project developer
 
 ## Education
 
-**B.Sc. in Mechatronics Engineering**, [Universidad Nacional de Ingeniería (UNI)](https://www.uni.edu.pe/), Peru &nbsp;·&nbsp; [TODO: graduation year]
+**B.Sc. in Mechatronics Engineering**, [Universidad Nacional de Ingeniería (UNI)](https://www.uni.edu.pe/), Peru &nbsp;·&nbsp; 2025
 
 ## Languages
 
-Spanish (native) · English ([TODO: level]) · Portuguese ([TODO: level, or delete])
+Spanish (native) · English (intermediate)
