@@ -2,10 +2,9 @@
 
 > A wheel-legged quadruped robot that measures soil moisture point by point along a drip-irrigation line.
 
-**Type:** [TODO: Personal / University] project &nbsp;·&nbsp; **Period:** [TODO] &nbsp;·&nbsp; **Status:** In development (hardware phase)
-**Lead developer:** [TODO: name / @github-user]
-**My role:** Technical lead (review of the lead developer's deliverables)
-**Code:** [TODO: repository link, or "private"]
+**Type:** University project &nbsp;·&nbsp; **Period:** Jul 2026 - present &nbsp;·&nbsp; **Status:** In development (hardware phase)
+
+**Technical Leadr:** [Alejandro Agapito](https://github.com/AlejandroAQ) &nbsp;·&nbsp; **Main Developer:** [Sebastián Paredes]() 
 
 <!-- Add the main photo: ![LUCI 3D assembly](../assets/luci/cover.jpg) -->
 
@@ -31,8 +30,7 @@ flowchart LR
 
 ## My contribution
 
-- Acted as **technical lead**: reviewed the deliverables of the lead developer ([TODO: name / @github-user]).
-- [TODO: optional, any specific decision or correction you made]
+- Acted as **technical lead**: reviewed the deliverables of the main developer [Sebastián Paredes]() .
 
 ## Progress
 
@@ -49,11 +47,7 @@ flowchart LR
 
 <!-- Replace each TODO with an image or video link. -->
 
-- [TODO: Photo or render of the body parts design]
-- [TODO: Photo of the 3D assembly]
-- [TODO: Video or photo: wheeled motion]
-- [TODO: Video or photo: articulated motion]
-- Payload test: evidence will be added once testing is complete.
+- ![3D assembly](../assets/LUCI/Full-body.png)
 
 ## Next steps
 
