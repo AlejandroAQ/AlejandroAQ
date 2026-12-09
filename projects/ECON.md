@@ -2,9 +2,9 @@
 
 > A battery-powered temperature and humidity sensor for bedrooms of elderly or vulnerable people, so that staff can check that air conditioning is working properly.
 
-**Type:** Personal project &nbsp;·&nbsp; **Developer:** me (sole developer) &nbsp;·&nbsp; **Period:** [TODO: start] – present
+**Type:** Personal project &nbsp;·&nbsp; **Developer:** me (sole developer) &nbsp;·&nbsp; **Period:** Oct 2026 – present
 **Status:** Active (design phase)
-**Code and design files:** [TODO: repository link, or "private"]
+**PCB design repository:** https://github.com/AlejandroAQ/econ_pcb_esp8684
 
 <!-- Add the main image: ![ECON schematic](../assets/econ/schematic.png) -->
 
@@ -38,10 +38,10 @@ I am the only developer: system architecture, schematic design, PCB design and 3
 
 | Decision | Why |
 |---|---|
-| Wi-Fi connectivity | Room data reaches a server without extra infrastructure [TODO: confirm or edit] |
+| Wi-Fi connectivity | Room data reaches a server without extra infrastructure |
 | Cloud or local storage | Flexible: some facilities may prefer data to stay on site |
 | Rechargeable battery, 6-month target | Rooms should not need frequent maintenance visits |
-| Microcontroller and sensor: [TODO: models] | [TODO: low-power reason] |
+| Microcontroller and sensor: Espressif & TI | Ease of programming and sensor accuracy |
 
 ## Progress
 
@@ -56,12 +56,8 @@ I am the only developer: system architecture, schematic design, PCB design and 3
 
 ## Evidence
 
-<!-- Replace each TODO with an image or file link. -->
-
-- [TODO: Schematic exported as an image or PDF]
-- [TODO: Hardware architecture diagram]
-- [TODO: Software architecture diagram]
-
+- ![Hardware architecture diagram](../assets/ECON/HW_Architecture.jpg)
+- ![Software architecture diagram](../assets/ECON/Firmware_Architecture.jpg)
 ## Next steps
 
 Finish the PCB layout, design the enclosure, build a prototype and measure its real battery life.
