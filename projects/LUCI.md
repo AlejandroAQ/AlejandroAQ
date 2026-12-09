@@ -4,7 +4,7 @@
 
 **Type:** University project &nbsp;·&nbsp; **Period:** Jul 2026 - present &nbsp;·&nbsp; **Status:** In development (hardware phase)
 
-**Technical Leadr:** [Alejandro Agapito](https://github.com/AlejandroAQ) &nbsp;·&nbsp; **Main Developer:** [Sebastián Paredes]() 
+**Technical Lead:** [Alejandro Agapito](https://github.com/AlejandroAQ) &nbsp;·&nbsp; **Main Developer:** Sebastián Paredes
 
 <!-- Add the main photo: ![LUCI 3D assembly](../assets/luci/cover.jpg) -->
 
@@ -30,7 +30,7 @@ flowchart LR
 
 ## My contribution
 
-- Acted as **technical lead**: reviewed the deliverables of the main developer [Sebastián Paredes]() .
+- Acted as **technical lead**: reviewed the deliverables of the main developer Sebastián Paredes.
 
 ## Progress
 
